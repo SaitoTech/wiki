@@ -2,7 +2,7 @@
 title: Saito Archive
 description: 
 published: true
-date: 2026-09-25T04:41:07.319Z
+date: 2026-12-16T07:30:14.506Z
 tags: 
 editor: code
 dateCreated: 2025-07-28T09:09:30.837Z
@@ -11,6 +11,7 @@ dateCreated: 2025-07-28T09:09:30.837Z
 <div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;margin-bottom:1rem"> <a href="https://mods.saito.io/archive.saito" class="is-asset-link" style="display:inline-flex;align-items:center;gap:0.35rem;padding:0.55rem 0.9rem;border:1px solid #ccc;border-radius:6px;background:#fff;color:#333 !important;text-decoration:none;line-height:1;white-space:nowrap;"> <span>⬇</span> <span>Download Module</span> </a> <a href="https://github.com/SaitoTech/saito/tree/master/node/mods/archive" style="display:inline-flex;align-items:center;gap:0.35rem;padding:0.55rem 0.9rem;border:1px solid #ccc;border-radius:6px;background:#fff;color:#333 !important;text-decoration:none;line-height:1;white-space:nowrap;"> <span>Source Code</span> <span style="font-size:0.85em;">↗</span> </a> <a href="https://wiki.saito.io/applications/install" style="display:inline-flex;align-items:center;gap:0.35rem;padding:0.55rem 0.9rem;border:1px solid #ccc;border-radius:6px;background:#fff;color:#333 !important;text-decoration:none;line-height:1;white-space:nowrap;"> <span>Installation Guide</span> <span style="font-size:0.85em;">↗</span> </a> </div> 
 
 <h1 class="toc-header" id="saito-archive"> Saito Archive</h1>
-<p>The Saito Archive is a default module that provides nodes with the ability to save transactions in a local database for fast-retrieval, and to serve these same transactions to peers on the network when requested. It is an important part of how the Saito Network supports an browser-to-browser mesh network.</p>
-<p>Common uses of the Archive module are to save the transactions that are related to network-supported NFTs. Modules like <a class="is-internal-link is-valid-page" href="/applications/redsquare">Saito Redsquare</a> use the Archive module to cache relevant tweets, and serve them to friends when they join the network.</p>
-<p>Most implementations of Saito bundle the Saito Archive by default with all applications. If you do not with to save transactions in your browser and serve them to friends, you can disable the Archive module through standard Account settings.</p>
+<p>The Saito Archive is a module that provides nodes with the ability to save transactions and files in a local database and to serve these same transactions to peers on the network when requested. Most servers and browsers run versions of this module, which is an important part of how the Saito Network supports an browser-to-browser mesh network.</p>
+<p>Most servers running the Archive module will cache transactions for the applications they run, typically with a server-configurable storage period. Different machines may cache data for different periods of time. </p>
+<p>Archive Nodes play an important role in caching network NFTs. Modules like <a class="is-internal-link is-valid-page" href="/applications/redsquare">Saito Redsquare</a> use it to cache relevant tweets. Games may use the Archive module to store recent moves for game playback. Modules that provide file storage may also use the Archive node as a manager for storing more permanent forms of data long-term.</p>
+<p>Most implementations of Saito bundle the Saito Archive by default with all applications. In browsers, this means that a minimal level of local caching will be done over transactions initiated by the user or NFTs that are sent to the user wallet. If you do not with to save such transactions in your browser and make them available to others, you can disable the Archive module through standard Account settings.</p>
