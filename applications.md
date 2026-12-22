@@ -2,7 +2,7 @@
 title: Saito Applications
 description: 
 published: true
-date: 2026-12-22T06:56:12.284Z
+date: 2026-12-22T06:56:50.081Z
 tags: 
 editor: markdown
 dateCreated: 2022-12-21T01:40:41.364Z
@@ -333,18 +333,7 @@ Applications on Saito look and feel like traditional web apps, but run atop the 
        <div class="app_title">TRX</div>
     </div>
   </a>
- 
-  
-  <a href="/applications/vault">
-    <div class="app_box">
-       <div class="app_img">
-         <img src="/img/vault.png" />
-       </div>
-       <div class="app_title">Vault</div>
-    </div>
-  </a>
-
-  
+   
   <a href="/applications/videocall">
     <div class="app_box">
        <div class="app_img">
