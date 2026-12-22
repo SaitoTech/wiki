@@ -2,7 +2,7 @@
 title: Welcome to the Saito Wiki
 description: Welcome to Saito Wiki
 published: true
-date: 2026-12-22T09:59:40.382Z
+date: 2026-12-22T10:11:25.325Z
 tags: 
 editor: markdown
 dateCreated: 2021-11-09T07:50:58.627Z
@@ -30,11 +30,9 @@ Abstractly, what Saito does is reverse an economic problem that is unsolvable in
 
 **Why Saito is Intellectually Challenging**
 
-To understand Saito fully it is necessary to understand both economics and computer science at a reasonable high level. The reason for this is that many of the limits accepted in existing blockchain designs come from long-standing assumptions in computer science and economics which are not obvious to those without experience in the field. Classic impossibility results assume that identities are free to create, that cheating has no economic cost, that networks cannot differentiate honest traffic from adversarial traffic, and that systems cannot force participants to make real trade-offs that will result in all attackers being worse off in equilibrium. Under those assumptions, large decentralized networks must either be slow, wasteful, or reliant on trusted intermediaries.
+To understand Saito fully it is necessary to understand both economics and computer science at a high level. The reason for this is that many of the theoretical limits accepted in existing blockchain designs come from assumptions in both fields that do not hold in permissionless systems. Classic impossibility results in computer science assume that identities are free to create, that cheating has no economic cost, that networks cannot differentiate honest traffic from adversarial traffic, and that systems cannot force participants to make trade-offs that will disadvantage only attackers.
 
-Saito changes the economic structure in ways that undermine these impossibility results. It makes Sybil behavior expensive, imposes an asymmetrically-expensive cost on the actions attackers must take to undermine consensus, and penalizes malicious behavior that is unmeasurable in other networks. By changing the underlying economic constraints that attackers face, Saito moves outside the space in which existing impossibility results bind. The result is a permissionless network that rewards the work that matters, penalizes the work that threatens it, and remains scalable as demand grows.
-
-This wiki exists to explain that architecture clearly and rigorously.
+Saito changes the economic structure in ways that avoid these problems. Sybilling is provably-expensive in the system, and imposes an asymmetrical cost that penalizes malicious attackers more than honest participants. By changing the underlying economic constraints that attackers face, Saito creates a permissionless network that rewards the work that matters, penalizes the actors that threaten it, and remains scalable as demand grows.
 
 **If you’re here to use the network** you can skip directly to the [live network](https://saito.io) or explore the *[applications](/applications)* running on Saito today. Be sure to also check out the new kinds of *[Smart NFTs](/nfts)* that routing signatures create and the new kinds of functionality that they support. 
 
