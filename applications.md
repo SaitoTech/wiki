@@ -2,7 +2,7 @@
 title: Saito Applications
 description: 
 published: true
-date: 2026-11-25T02:16:24.414Z
+date: 2026-12-22T06:56:12.284Z
 tags: 
 editor: markdown
 dateCreated: 2022-12-21T01:40:41.364Z
@@ -76,15 +76,6 @@ Applications on Saito look and feel like traditional web apps, but run atop the 
     </div>
   </a>
 
-  <a href="/applications/encrypt">
-    <div class="app_box">
-      <div class="app_img">
-        <img src="/img/encrypt.jpg" />
-      </div>
-      <div class="app_title">Encrypt</div>
-    </div>
-  </a>
-  
   <a href="/applications/eth">
     <div class="app_box">
       <div class="app_img">
@@ -94,15 +85,6 @@ Applications on Saito look and feel like traditional web apps, but run atop the 
     </div>
   </a>
 
-  <a href="/applications/fileshare">
-    <div class="app_box">
-      <div class="app_img">
-        <img src="/fileshare-sq.png" />
-      </div>
-      <div class="app_title">Fileshare</div>
-    </div>
-  </a>
- 
   <a href="/applications/his">
     <div class="app_box">
        <div class="app_img">
